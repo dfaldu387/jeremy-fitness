@@ -1,0 +1,1 @@
+../../../../../node_modules/@appcitor/react-native-voice-to-text/ios/generated/RNVoiceToTextSpecJSI.h

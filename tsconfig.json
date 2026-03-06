@@ -1,0 +1,39 @@
+{
+  "extends": "@react-native/typescript-config/tsconfig.json",
+  "include": ["src", "declarations.d.ts", "App.js","./src/types/**/*.d.ts", ],
+  "exclude": [ "node_modules", "babel.config.js", "metro.config.js", "jest.config.js" ],
+  "compilerOptions": {
+    "allowJs": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "isolatedModules": true,
+    "jsx": "react-native",
+    "lib": ["ESNext"],
+    "moduleResolution": "Bundler",
+    "noEmit": true,
+    "strict": true,
+    "target": "ESNext",
+    "noImplicitAny": false,
+    "baseUrl": "./src",
+    "paths": {
+      "@svgs/*": ["asset/svgs/*"],
+      "@icons/*": ["asset/icons/*"],
+      "@images/*": ["asset/images/*"],
+      "@gifs/*": ["asset/gifs/*"],
+      "@components/*": ["components/*"],
+      "@constants/*": ["constants/*"],
+      "@context/*": ["context/*"],
+      "@functions/*": ["functions/*"],
+      "@helper": ["helper"],
+      "@hooks/*": ["hooks/*"],
+      "@navigation/*": ["navigation/*"],
+      "@screens/*": ["screens/*"],
+      "@styles": ["styles"],
+      "@types/*": ["types/*"],
+      "@utility": ["utility"],
+      "@customHooks": ["customHooks"],
+      "@customHooks/*": ["customHooks/*"],
+      "@services/*": ["services/*"]
+    }
+  }
+}

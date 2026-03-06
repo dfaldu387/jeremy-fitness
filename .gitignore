@@ -32,3 +32,12 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Secret/Environment files
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+credentials.json
+serviceAccountKey.json

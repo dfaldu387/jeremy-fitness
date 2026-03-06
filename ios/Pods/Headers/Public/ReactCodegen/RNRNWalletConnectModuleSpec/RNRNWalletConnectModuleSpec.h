@@ -1,0 +1,1 @@
+../../../../../build/generated/ios/RNRNWalletConnectModuleSpec/RNRNWalletConnectModuleSpec.h

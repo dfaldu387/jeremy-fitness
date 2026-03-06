@@ -1,0 +1,58 @@
+{
+  "name": "VoiceToText",
+  "version": "0.2.1",
+  "summary": "This can use to convert voice to text real time in device",
+  "homepage": "https://github.com/ChathuraLiyanapathirana/react-native-voice-to-text#readme",
+  "license": "MIT",
+  "authors": "ChathuraBuddhika <cbuddhika3@gmail.com> (https://github.com/ChathuraLiyanapathirana)",
+  "platforms": {
+    "ios": "15.1"
+  },
+  "source": {
+    "git": "https://github.com/ChathuraLiyanapathirana/react-native-voice-to-text.git",
+    "tag": "0.2.1"
+  },
+  "source_files": "ios/**/*.{h,m,mm,cpp}",
+  "private_header_files": "ios/generated/**/*.h",
+  "frameworks": [
+    "Speech",
+    "AVFoundation"
+  ],
+  "compiler_flags": "-DRCT_NEW_ARCH_ENABLED=1",
+  "dependencies": {
+    "React-Core": [],
+    "React-RCTFabric": [],
+    "ReactCodegen": [],
+    "RCTRequired": [],
+    "RCTTypeSafety": [],
+    "ReactCommon/turbomodule/bridging": [],
+    "ReactCommon/turbomodule/core": [],
+    "React-NativeModulesApple": [],
+    "Yoga": [],
+    "React-Fabric": [],
+    "React-graphics": [],
+    "React-utils": [],
+    "React-featureflags": [],
+    "React-debug": [],
+    "React-ImageManager": [],
+    "React-rendererdebug": [],
+    "React-jsi": [],
+    "React-renderercss": [],
+    "hermes-engine": [],
+    "React-hermes": [],
+    "glog": [],
+    "boost": [],
+    "DoubleConversion": [],
+    "fast_float": [],
+    "fmt": [],
+    "RCT-Folly": [],
+    "SocketRocket": [],
+    "RCT-Folly/Fabric": []
+  },
+  "pod_target_xcconfig": {
+    "HEADER_SEARCH_PATHS": "\"$(PODS_ROOT)/Headers/Private/Yoga\"",
+    "CLANG_CXX_LANGUAGE_STANDARD": "c++20",
+    "OTHER_CPLUSPLUSFLAGS": "$(inherited) -DRCT_NEW_ARCH_ENABLED=1 ",
+    "OTHER_SWIFT_FLAGS": "$(inherited) -DRCT_NEW_ARCH_ENABLED"
+  }
+}
